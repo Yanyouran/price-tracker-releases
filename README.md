@@ -4,7 +4,7 @@
 
 ## 最新版本
 
-**v0.2.0** · 2026-08-25
+**v0.2.1** · 2026-08-25
 
 [前往 Releases 下载最新版](https://github.com/Yanyouran/price-tracker-releases/releases/latest)
 
@@ -29,7 +29,7 @@
 
 ## 下载包说明
 
-Release 中的 `price-tracker-pwa-v0.2.0.zip` 是已构建的静态 PWA 文件，可部署到 `/price-tracker-releases/` 子路径。普通手机用户建议直接使用上方“在线使用”链接。
+Release 中的 `price-tracker-pwa-v0.2.1.zip` 是已构建的静态 PWA 文件，可部署到 `/price-tracker-releases/` 子路径。普通手机用户建议直接使用上方“在线使用”链接。
 
 ## 数据提醒
 
